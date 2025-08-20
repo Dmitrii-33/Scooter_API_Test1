@@ -1,3 +1,4 @@
+# Дмитрий Мордовских, 33-я когорта — Финальный проект. Инженер по тестированию плюс
 import data
 import sender_request
 import pytest
