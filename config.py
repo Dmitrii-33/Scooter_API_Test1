@@ -1,5 +1,5 @@
 # BASE_URL базовый URL веб-сервиса для доступа к API
-BASE_URL = "https://77d2b5f7-6120-4982-8320-ef8a96f8ddcb.serverhub.praktikum-services.ru"
+BASE_URL = "https://27c15347-fe35-41a8-80ff-c6bb5ecf86e3.serverhub.praktikum-services.ru"
 
 #ручка создания заказа
 CREATE_ORDER = "/api/v1/orders"
